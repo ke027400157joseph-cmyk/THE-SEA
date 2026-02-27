@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Ocean Wonder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>🌊 Ocean Wonder</h1>
+            <p>"The sea, once it casts its spell, holds one in its net of wonder forever."</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="fish.html">Fish Facts</a>
+        <a href="conservation.html">Conservation</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="manual.html">Manual</a>
+    </nav>
+
+    <main>
+        <section class="page-section active">
+            <h2>Conservation Projects</h2>
+            <p>Join our initiatives to make a real difference.</p>
+            <br>
+            <div class="project-list">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a8723ba3f9?auto=format&fit=crop&w=400&q=80" alt="Beach Cleanup">
+                    <h3>🌊 Clean Beach Initiative</h3>
+                    <p>Organize or join a local beach cleanup to remove plastic waste.</p>
+                    <button class="action-btn" onclick="joinProject('Clean Beach Initiative')">Join This Project</button>
+                </div>
+                <div class="project-card">
+                    <img src="kpd.png" alt="Turtle Protection">
+                    <h3>🐢 Turtle Protection</h3>
+                    <p>Support efforts to protect nesting sites and reduce bycatch.</p>
+                    <button class="action-btn" onclick="joinProject('Turtle Protection')">Join This Project</button>
+                </div>
+                <div class="project-card">
+                    <img src="comp.jpg" alt="Plastic Free">
+                    <h3>♻️ Plastic Free Ocean</h3>
+                    <p>Pledge to reduce single-use plastics in your daily life.</p>
+                    <button class="action-btn" onclick="joinProject('Plastic Free Ocean')">Join This Project</button>
+                </div>
+                <div class="project-card">
+                    <img src="ombi%20langu.jpg" alt="Coral Restoration">
+                    <h3>🪸 Coral Restoration</h3>
+                    <p>Help rebuild damaged coral reefs through planting and monitoring.</p>
+                    <button class="action-btn" onclick="joinProject('Coral Restoration')">Join This Project</button>
+                </div>
+            </div>
+            
+            <h3 style="margin-top:2rem;">📋 My Project History</h3>
+            <div id="project-history"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; joseph's Ocean Wonder. Protecting the Blue Planet.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

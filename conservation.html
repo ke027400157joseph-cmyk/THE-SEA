@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conservation | Ocean Wonder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>🌊 Ocean Wonder</h1>
+            <p>"The sea, once it casts its spell, holds one in its net of wonder forever."</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="fish.html">Fish Facts</a>
+        <a href="conservation.html" class="active">Conservation</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="manual.html">Manual</a>
+    </nav>
+
+    <main>
+        <section class="page-section active">
+            <h2>Sea Conservation</h2>
+            <p>Protecting our oceans is a sacred duty. Learn about the threats and how you can make a difference.</p>
+            <br>
+            
+            <h3>⚠️ Major Threats to the Ocean</h3>
+            <div class="info-cards">
+                <div class="card threat-card">
+                    <div class="icon">🛢️</div>
+                    <h3>Pollution</h3>
+                    <p>Plastic waste and oil spills harm marine life and ecosystems.</p>
+                </div>
+                <div class="card threat-card">
+                    <div class="icon">🎣</div>
+                    <h3>Overfishing</h3>
+                    <p>Catching fish faster than they can reproduce depletes stocks.</p>
+                </div>
+                <div class="card threat-card">
+                    <div class="icon">🌡️</div>
+                    <h3>Climate Change</h3>
+                    <p>Rising temperatures cause coral bleaching and acidification.</p>
+                </div>
+            </div>
+
+            <br><hr><br>
+
+            <h3>✅ How You Can Help</h3>
+            <div class="info-cards">
+                <div class="card solution-card">
+                    <div class="icon">♻️</div>
+                    <h3>Reduce Plastic</h3>
+                    <p>Use reusable bags, bottles, and straws to minimize waste.</p>
+                </div>
+                <div class="card solution-card">
+                    <div class="icon">🐟</div>
+                    <h3>Sustainable Seafood</h3>
+                    <p>Choose seafood that is caught or farmed in environmentally friendly ways.</p>
+                </div>
+                <div class="card solution-card">
+                    <div class="icon">👣</div>
+                    <h3>Carbon Footprint</h3>
+                    <p>Reduce energy consumption to lower ocean acidification.</p>
+                </div>
+            </div>
+
+            <br><hr><br>
+
+            <h2>My Conservation Pledges</h2>
+            <p>Commit to these actions to protect the sea. Your progress is saved.</p>
+            <br>
+            <div class="pledge-tracker">
+                <div class="pledge-item">
+                    <input type="checkbox" id="pledge1" onchange="togglePledge('pledge1', 'I will reduce single-use plastics')">
+                    <label for="pledge1">I will reduce single-use plastics</label>
+                </div>
+                <div class="pledge-item">
+                    <input type="checkbox" id="pledge2" onchange="togglePledge('pledge2', 'I will choose sustainable seafood')">
+                    <label for="pledge2">I will choose sustainable seafood</label>
+                </div>
+                <div class="pledge-item">
+                    <input type="checkbox" id="pledge3" onchange="togglePledge('pledge3', 'I will participate in a beach cleanup')">
+                    <label for="pledge3">I will participate in a beach cleanup</label>
+                </div>
+                <div class="pledge-item">
+                    <input type="checkbox" id="pledge4" onchange="togglePledge('pledge4', 'I will educate others about ocean conservation')">
+                    <label for="pledge4">I will educate others about ocean conservation</label>
+                </div>
+                <div class="pledge-item">
+                    <input type="checkbox" id="pledge5" onchange="togglePledge('pledge5', 'I will reduce my carbon footprint')">
+                    <label for="pledge5">I will reduce my carbon footprint</label>
+                </div>
+            </div>
+
+            <div class="impact-score">
+                <h3>Your Conservation Impact</h3>
+                <p>Pledges Completed: <span id="pledge-count">0</span> / 5</p>
+                <div class="progress-bar">
+                    <div id="progress-fill" style="width: 0%;"></div>
+                </div>
+                <p id="impact-message" style="margin-top: 10px; font-style: italic;"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Ocean Wonder. Protecting the Blue Planet.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

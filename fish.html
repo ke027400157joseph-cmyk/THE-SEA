@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fish Facts | Ocean Wonder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>🌊 Ocean Wonder</h1>
+            <p>"The sea, once it casts its spell, holds one in its net of wonder forever."</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="fish.html" class="active">Fish Facts</a>
+        <a href="conservation.html">Conservation</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="manual.html">Manual</a>
+    </nav>
+
+    <main>
+        <section class="page-section active">
+            <h2>Characteristics of Fish</h2>
+            <p>Fish are aquatic vertebrates that have gills, fins, and scales. Learn what makes them unique.</p>
+            <br>
+            
+            <div class="info-cards">
+                <div class="card">
+                    <div class="icon">🌬️</div>
+                    <h3>Gills</h3>
+                    <p>Fish breathe underwater using gills to extract oxygen from water.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🏊</div>
+                    <h3>Fins</h3>
+                    <p>Fins help fish swim, steer, and maintain balance in the water.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🛡️</div>
+                    <h3>Scales</h3>
+                    <p>Most fish have scales that protect their skin from injury and infection.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🌡️</div>
+                    <h3>Cold-Blooded</h3>
+                    <p>Fish are ectothermic, meaning their body temperature changes with the water.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🦴</div>
+                    <h3>Vertebrates</h3>
+                    <p>Fish have a backbone (spine) which supports their body structure.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🎈</div>
+                    <h3>Swim Bladder</h3>
+                    <p>An internal organ that helps fish control their buoyancy (floating).</p>
+                </div>
+            </div>
+
+            <br><hr><br>
+
+            <h2>Is It a Fish? Quiz</h2>
+            <p>Test your knowledge! Select whether the animal is a fish or not.</p>
+            <br>
+            <div class="quiz-container">
+                <div class="quiz-question">
+                    <h3 id="quiz-animal">Loading...</h3>
+                    <div class="quiz-buttons">
+                        <button class="action-btn" onclick="answerQuiz(true)">Yes, it's a Fish</button>
+                        <button class="action-btn" style="background-color: var(--danger);" onclick="answerQuiz(false)">No, not a Fish</button>
+                    </div>
+                </div>
+                <div id="quiz-feedback" class="feedback-box"></div>
+            </div>
+
+            <br>
+            <div class="score-board">
+                <h3>Your Quiz Score</h3>
+                <p>Correct Answers: <span id="score-count">0</span></p>
+                <button onclick="resetScore()" style="background:none; border:none; color:var(--danger); cursor:pointer; text-decoration:underline; margin-top:10px;">Reset Score</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Ocean Wonder. Protecting the Blue Planet.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
